@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "6dd2d1d0",
-      "symbol": "CADCHF=X",
-      "type": "CALL",
-      "entry_price": 0.5873500108718872,
-      "entry_time": "2026-11-30T11:30:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "4a2424b0",
       "symbol": "CADCHF=X",
       "type": "CALL",
@@ -2385,6 +2377,17 @@
       "exit_time": "2026-11-30T09:30:00+00:00",
       "win": true,
       "pips": 7.16
+    },
+    {
+      "id": "6dd2d1d0",
+      "symbol": "CADCHF=X",
+      "type": "CALL",
+      "entry_price": 0.5873500108718872,
+      "exit_price": 0.5871400237083435,
+      "entry_time": "2026-11-30T11:30:00+00:00",
+      "exit_time": "2026-11-30T12:00:00+00:00",
+      "win": false,
+      "pips": 2.1
     }
   ],
   "daily_counter_date": "2026-11-30",
