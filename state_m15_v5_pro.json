@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "bee23544",
-      "symbol": "USDJPY=X",
-      "type": "CALL",
-      "entry_price": 159.5,
-      "entry_time": "2026-11-30T13:15:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "815dab07",
       "symbol": "USDCAD=X",
       "type": "CALL",
@@ -2407,6 +2399,17 @@
       "exit_time": "2026-11-30T12:15:00+00:00",
       "win": false,
       "pips": 1.0
+    },
+    {
+      "id": "bee23544",
+      "symbol": "USDJPY=X",
+      "type": "CALL",
+      "entry_price": 159.5,
+      "exit_price": 159.57000732421875,
+      "entry_time": "2026-11-30T13:15:00+00:00",
+      "exit_time": "2026-11-30T13:45:00+00:00",
+      "win": true,
+      "pips": 7.0
     }
   ],
   "daily_counter_date": "2026-11-30",
