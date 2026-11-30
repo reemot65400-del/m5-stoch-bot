@@ -1,6 +1,17 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "AUDCAD=X": "2026-11-30T20:45:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "4506c8d8",
+      "symbol": "AUDCAD=X",
+      "type": "PUT",
+      "entry_price": 0.9446499943733215,
+      "entry_time": "2026-11-30T20:15:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2424,7 +2435,7 @@
     }
   ],
   "daily_counter_date": "2026-11-30",
-  "daily_signal_count": 7,
+  "daily_signal_count": 8,
   "last_daily_report": "2026-11-29",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": ""
