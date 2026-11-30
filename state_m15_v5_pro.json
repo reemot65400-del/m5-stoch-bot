@@ -1,6 +1,6 @@
 {
   "frozen_pairs": {
-    "USDJPY=X": "2026-11-30T13:45:00+00:00"
+    "USDCAD=X": "2026-11-30T14:00:00+00:00"
   },
   "open_trades": [
     {
@@ -9,6 +9,14 @@
       "type": "CALL",
       "entry_price": 159.5,
       "entry_time": "2026-11-30T13:15:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "815dab07",
+      "symbol": "USDCAD=X",
+      "type": "CALL",
+      "entry_price": 1.42576003074646,
+      "entry_time": "2026-11-30T13:30:00+00:00",
       "signal_sent": true
     }
   ],
@@ -2402,7 +2410,7 @@
     }
   ],
   "daily_counter_date": "2026-11-30",
-  "daily_signal_count": 5,
+  "daily_signal_count": 6,
   "last_daily_report": "2026-11-29",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": ""
