@@ -8,38 +8,6 @@
   },
   "open_trades": [
     {
-      "id": "de2d4b6d",
-      "symbol": "EURUSD=X",
-      "type": "PUT",
-      "entry_price": 1.0906314849853516,
-      "entry_time": "2026-12-01T07:30:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "b4003e54",
-      "symbol": "GBPUSD=X",
-      "type": "PUT",
-      "entry_price": 1.306045651435852,
-      "entry_time": "2026-12-01T07:30:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "2144f794",
-      "symbol": "USDCHF=X",
-      "type": "CALL",
-      "entry_price": 0.8397700190544128,
-      "entry_time": "2026-12-01T07:30:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "0364e76c",
-      "symbol": "GBPCHF=X",
-      "type": "CALL",
-      "entry_price": 1.096709966659546,
-      "entry_time": "2026-12-01T07:30:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "d93f9201",
       "symbol": "EURUSD=X",
       "type": "PUT",
@@ -2511,6 +2479,50 @@
       "exit_time": "2026-11-30T20:45:00+00:00",
       "win": false,
       "pips": 1.4
+    },
+    {
+      "id": "de2d4b6d",
+      "symbol": "EURUSD=X",
+      "type": "PUT",
+      "entry_price": 1.0906314849853516,
+      "exit_price": 1.0914647579193115,
+      "entry_time": "2026-12-01T07:30:00+00:00",
+      "exit_time": "2026-12-01T08:00:00+00:00",
+      "win": false,
+      "pips": 8.33
+    },
+    {
+      "id": "b4003e54",
+      "symbol": "GBPUSD=X",
+      "type": "PUT",
+      "entry_price": 1.306045651435852,
+      "exit_price": 1.3071212768554688,
+      "entry_time": "2026-12-01T07:30:00+00:00",
+      "exit_time": "2026-12-01T08:00:00+00:00",
+      "win": false,
+      "pips": 10.76
+    },
+    {
+      "id": "2144f794",
+      "symbol": "USDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.8397700190544128,
+      "exit_price": 0.838949978351593,
+      "entry_time": "2026-12-01T07:30:00+00:00",
+      "exit_time": "2026-12-01T08:00:00+00:00",
+      "win": false,
+      "pips": 8.2
+    },
+    {
+      "id": "0364e76c",
+      "symbol": "GBPCHF=X",
+      "type": "CALL",
+      "entry_price": 1.096709966659546,
+      "exit_price": 1.0965100526809692,
+      "entry_time": "2026-12-01T07:30:00+00:00",
+      "exit_time": "2026-12-01T08:00:00+00:00",
+      "win": false,
+      "pips": 2.0
     }
   ],
   "daily_counter_date": "2026-12-01",
