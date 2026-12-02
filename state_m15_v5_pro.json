@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "c9be5b0a",
-      "symbol": "GBPUSD=X",
-      "type": "PUT",
-      "entry_price": 1.303441047668457,
-      "entry_time": "2026-12-02T11:30:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2727,6 +2718,17 @@
       "exit_time": "2026-12-02T11:45:00+00:00",
       "win": false,
       "pips": 1.19
+    },
+    {
+      "id": "c9be5b0a",
+      "symbol": "GBPUSD=X",
+      "type": "PUT",
+      "entry_price": 1.303441047668457,
+      "exit_price": 1.3030674457550049,
+      "entry_time": "2026-12-02T11:30:00+00:00",
+      "exit_time": "2026-12-02T12:00:00+00:00",
+      "win": true,
+      "pips": 3.74
     }
   ],
   "daily_counter_date": "2026-12-02",
