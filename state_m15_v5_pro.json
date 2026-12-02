@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "d04d8993",
-      "symbol": "GBPUSD=X",
-      "type": "PUT",
-      "entry_price": 1.3033220767974854,
-      "entry_time": "2026-12-02T11:15:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "c9be5b0a",
       "symbol": "GBPUSD=X",
       "type": "PUT",
@@ -2726,6 +2718,17 @@
       "exit_time": "2026-12-02T07:45:00+00:00",
       "win": true,
       "pips": 9.1
+    },
+    {
+      "id": "d04d8993",
+      "symbol": "GBPUSD=X",
+      "type": "PUT",
+      "entry_price": 1.3033220767974854,
+      "exit_price": 1.303441047668457,
+      "entry_time": "2026-12-02T11:15:00+00:00",
+      "exit_time": "2026-12-02T11:45:00+00:00",
+      "win": false,
+      "pips": 1.19
     }
   ],
   "daily_counter_date": "2026-12-02",
