@@ -5,14 +5,6 @@
   },
   "open_trades": [
     {
-      "id": "2a633167",
-      "symbol": "USDCHF=X",
-      "type": "CALL",
-      "entry_price": 0.8480200171470642,
-      "entry_time": "2026-12-03T09:45:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "08c91d52",
       "symbol": "EURUSD=X",
       "type": "PUT",
@@ -2812,6 +2804,17 @@
       "exit_time": "2026-12-03T09:00:00+00:00",
       "win": false,
       "pips": 2.1
+    },
+    {
+      "id": "2a633167",
+      "symbol": "USDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.8480200171470642,
+      "exit_price": 0.8489500284194946,
+      "entry_time": "2026-12-03T09:45:00+00:00",
+      "exit_time": "2026-12-03T10:15:00+00:00",
+      "win": true,
+      "pips": 9.3
     }
   ],
   "daily_counter_date": "2026-12-03",
