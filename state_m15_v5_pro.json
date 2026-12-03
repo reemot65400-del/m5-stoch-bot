@@ -1,8 +1,5 @@
 {
-  "frozen_pairs": {
-    "EURUSD=X": "2026-12-03T10:30:00+00:00",
-    "EURCAD=X": "2026-12-03T10:30:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "08c91d52",
