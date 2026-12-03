@@ -1,7 +1,5 @@
 {
-  "frozen_pairs": {
-    "USDCAD=X": "2026-12-03T07:45:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "5823892c",
