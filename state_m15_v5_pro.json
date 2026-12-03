@@ -1,6 +1,7 @@
 {
   "frozen_pairs": {
-    "USDCHF=X": "2026-12-03T10:15:00+00:00"
+    "EURUSD=X": "2026-12-03T10:30:00+00:00",
+    "EURCAD=X": "2026-12-03T10:30:00+00:00"
   },
   "open_trades": [
     {
@@ -9,6 +10,22 @@
       "type": "CALL",
       "entry_price": 0.8480200171470642,
       "entry_time": "2026-12-03T09:45:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "08c91d52",
+      "symbol": "EURUSD=X",
+      "type": "PUT",
+      "entry_price": 1.0840108394622803,
+      "entry_time": "2026-12-03T10:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "0ec25f88",
+      "symbol": "EURCAD=X",
+      "type": "PUT",
+      "entry_price": 1.5449399948120117,
+      "entry_time": "2026-12-03T10:00:00+00:00",
       "signal_sent": true
     }
   ],
@@ -2798,7 +2815,7 @@
     }
   ],
   "daily_counter_date": "2026-12-03",
-  "daily_signal_count": 4,
+  "daily_signal_count": 6,
   "last_daily_report": "2026-12-02",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
