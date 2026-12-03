@@ -1,23 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "8b3ed3f4",
-      "symbol": "USDJPY=X",
-      "type": "CALL",
-      "entry_price": 160.67799377441406,
-      "entry_time": "2026-12-03T08:30:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "ac272e87",
-      "symbol": "USDCHF=X",
-      "type": "CALL",
-      "entry_price": 0.8504199981689453,
-      "entry_time": "2026-12-03T08:30:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2779,6 +2762,28 @@
       "exit_time": "2026-12-03T07:45:00+00:00",
       "win": true,
       "pips": 5.6
+    },
+    {
+      "id": "8b3ed3f4",
+      "symbol": "USDJPY=X",
+      "type": "CALL",
+      "entry_price": 160.67799377441406,
+      "exit_price": 160.6739959716797,
+      "entry_time": "2026-12-03T08:30:00+00:00",
+      "exit_time": "2026-12-03T09:00:00+00:00",
+      "win": false,
+      "pips": 0.4
+    },
+    {
+      "id": "ac272e87",
+      "symbol": "USDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.8504199981689453,
+      "exit_price": 0.8502100110054016,
+      "entry_time": "2026-12-03T08:30:00+00:00",
+      "exit_time": "2026-12-03T09:00:00+00:00",
+      "win": false,
+      "pips": 2.1
     }
   ],
   "daily_counter_date": "2026-12-03",
