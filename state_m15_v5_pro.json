@@ -1,23 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "08c91d52",
-      "symbol": "EURUSD=X",
-      "type": "PUT",
-      "entry_price": 1.0840108394622803,
-      "entry_time": "2026-12-03T10:00:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "0ec25f88",
-      "symbol": "EURCAD=X",
-      "type": "PUT",
-      "entry_price": 1.5449399948120117,
-      "entry_time": "2026-12-03T10:00:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2812,6 +2795,28 @@
       "exit_time": "2026-12-03T10:15:00+00:00",
       "win": true,
       "pips": 9.3
+    },
+    {
+      "id": "08c91d52",
+      "symbol": "EURUSD=X",
+      "type": "PUT",
+      "entry_price": 1.0840108394622803,
+      "exit_price": 1.0838934183120728,
+      "entry_time": "2026-12-03T10:00:00+00:00",
+      "exit_time": "2026-12-03T10:30:00+00:00",
+      "win": true,
+      "pips": 1.17
+    },
+    {
+      "id": "0ec25f88",
+      "symbol": "EURCAD=X",
+      "type": "PUT",
+      "entry_price": 1.5449399948120117,
+      "exit_price": 1.544819951057434,
+      "entry_time": "2026-12-03T10:00:00+00:00",
+      "exit_time": "2026-12-03T10:30:00+00:00",
+      "win": true,
+      "pips": 1.2
     }
   ],
   "daily_counter_date": "2026-12-03",
