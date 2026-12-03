@@ -1,6 +1,17 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "USDCHF=X": "2026-12-03T10:15:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "2a633167",
+      "symbol": "USDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.8480200171470642,
+      "entry_time": "2026-12-03T09:45:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2787,7 +2798,7 @@
     }
   ],
   "daily_counter_date": "2026-12-03",
-  "daily_signal_count": 3,
+  "daily_signal_count": 4,
   "last_daily_report": "2026-12-02",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
