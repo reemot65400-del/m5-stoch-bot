@@ -4,30 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "cbde6d84",
-      "symbol": "EURAUD=X",
-      "type": "PUT",
-      "entry_price": 1.6349600553512573,
-      "entry_time": "2026-12-03T11:15:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "8a99ab7d",
-      "symbol": "GBPAUD=X",
-      "type": "PUT",
-      "entry_price": 1.9594500064849854,
-      "entry_time": "2026-12-03T11:15:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "c0d1f496",
-      "symbol": "CHFJPY=X",
-      "type": "PUT",
-      "entry_price": 189.25399780273438,
-      "entry_time": "2026-12-03T11:15:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "ab32c7b0",
       "symbol": "GBPAUD=X",
       "type": "PUT",
@@ -2852,6 +2828,39 @@
       "exit_time": "2026-12-03T10:30:00+00:00",
       "win": true,
       "pips": 1.2
+    },
+    {
+      "id": "cbde6d84",
+      "symbol": "EURAUD=X",
+      "type": "PUT",
+      "entry_price": 1.6349600553512573,
+      "exit_price": 1.636430025100708,
+      "entry_time": "2026-12-03T11:15:00+00:00",
+      "exit_time": "2026-12-03T11:45:00+00:00",
+      "win": false,
+      "pips": 14.7
+    },
+    {
+      "id": "8a99ab7d",
+      "symbol": "GBPAUD=X",
+      "type": "PUT",
+      "entry_price": 1.9594500064849854,
+      "exit_price": 1.961459994316101,
+      "entry_time": "2026-12-03T11:15:00+00:00",
+      "exit_time": "2026-12-03T11:45:00+00:00",
+      "win": false,
+      "pips": 20.1
+    },
+    {
+      "id": "c0d1f496",
+      "symbol": "CHFJPY=X",
+      "type": "PUT",
+      "entry_price": 189.25399780273438,
+      "exit_price": 189.18600463867188,
+      "entry_time": "2026-12-03T11:15:00+00:00",
+      "exit_time": "2026-12-03T11:45:00+00:00",
+      "win": true,
+      "pips": 6.8
     }
   ],
   "daily_counter_date": "2026-12-03",
