@@ -1,6 +1,26 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "USDJPY=X": "2026-12-03T09:00:00+00:00",
+    "USDCHF=X": "2026-12-03T09:00:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "8b3ed3f4",
+      "symbol": "USDJPY=X",
+      "type": "CALL",
+      "entry_price": 160.67799377441406,
+      "entry_time": "2026-12-03T08:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "ac272e87",
+      "symbol": "USDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.8504199981689453,
+      "entry_time": "2026-12-03T08:30:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2765,7 +2785,7 @@
     }
   ],
   "daily_counter_date": "2026-12-03",
-  "daily_signal_count": 1,
+  "daily_signal_count": 3,
   "last_daily_report": "2026-12-02",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
