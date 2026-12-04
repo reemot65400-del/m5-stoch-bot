@@ -1,6 +1,44 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "AUDUSD=X": "2026-12-04T14:00:00+00:00",
+    "NZDUSD=X": "2026-12-04T14:00:00+00:00",
+    "GBPAUD=X": "2026-12-04T14:00:00+00:00",
+    "CHFJPY=X": "2026-12-04T14:00:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "22de217b",
+      "symbol": "AUDUSD=X",
+      "type": "PUT",
+      "entry_price": 0.6603711247444153,
+      "entry_time": "2026-12-04T13:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "b8d61466",
+      "symbol": "NZDUSD=X",
+      "type": "PUT",
+      "entry_price": 0.5396363139152527,
+      "entry_time": "2026-12-04T13:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "96dfa986",
+      "symbol": "GBPAUD=X",
+      "type": "CALL",
+      "entry_price": 1.9681799411773682,
+      "entry_time": "2026-12-04T13:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "9edc07f1",
+      "symbol": "CHFJPY=X",
+      "type": "PUT",
+      "entry_price": 188.8300018310547,
+      "entry_time": "2026-12-04T13:30:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -2897,7 +2935,7 @@
     }
   ],
   "daily_counter_date": "2026-12-04",
-  "daily_signal_count": 2,
+  "daily_signal_count": 6,
   "last_daily_report": "2026-12-03",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
