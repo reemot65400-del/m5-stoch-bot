@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "acab192f",
-      "symbol": "GBPCAD=X",
-      "type": "CALL",
-      "entry_price": 1.8504999876022339,
-      "entry_time": "2026-12-08T08:15:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3035,6 +3026,17 @@
       "exit_time": "2026-12-08T08:15:00+00:00",
       "win": false,
       "pips": 0.8
+    },
+    {
+      "id": "acab192f",
+      "symbol": "GBPCAD=X",
+      "type": "CALL",
+      "entry_price": 1.8504999876022339,
+      "exit_price": 1.8501900434494019,
+      "entry_time": "2026-12-08T08:15:00+00:00",
+      "exit_time": "2026-12-08T08:45:00+00:00",
+      "win": false,
+      "pips": 3.1
     }
   ],
   "daily_counter_date": "2026-12-08",
