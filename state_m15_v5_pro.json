@@ -1,23 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "f43acc5a",
-      "symbol": "EURGBP=X",
-      "type": "CALL",
-      "entry_price": 0.8358700275421143,
-      "entry_time": "2026-12-08T07:45:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "007d3d10",
-      "symbol": "EURCAD=X",
-      "type": "CALL",
-      "entry_price": 1.547629952430725,
-      "entry_time": "2026-12-08T07:45:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3021,6 +3004,28 @@
       "exit_time": "2026-12-08T08:00:00+00:00",
       "win": true,
       "pips": 1.1
+    },
+    {
+      "id": "f43acc5a",
+      "symbol": "EURGBP=X",
+      "type": "CALL",
+      "entry_price": 0.8358700275421143,
+      "exit_price": 0.8359599709510803,
+      "entry_time": "2026-12-08T07:45:00+00:00",
+      "exit_time": "2026-12-08T08:15:00+00:00",
+      "win": true,
+      "pips": 0.9
+    },
+    {
+      "id": "007d3d10",
+      "symbol": "EURCAD=X",
+      "type": "CALL",
+      "entry_price": 1.547629952430725,
+      "exit_price": 1.5475499629974365,
+      "entry_time": "2026-12-08T07:45:00+00:00",
+      "exit_time": "2026-12-08T08:15:00+00:00",
+      "win": false,
+      "pips": 0.8
     }
   ],
   "daily_counter_date": "2026-12-08",
