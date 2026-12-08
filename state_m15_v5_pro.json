@@ -1,7 +1,7 @@
 {
   "frozen_pairs": {
-    "EURCAD=X": "2026-12-08T08:00:00+00:00",
-    "GBPCAD=X": "2026-12-08T08:00:00+00:00"
+    "EURGBP=X": "2026-12-08T08:15:00+00:00",
+    "EURCAD=X": "2026-12-08T08:15:00+00:00"
   },
   "open_trades": [
     {
@@ -18,6 +18,22 @@
       "type": "CALL",
       "entry_price": 1.851289987564087,
       "entry_time": "2026-12-08T07:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "f43acc5a",
+      "symbol": "EURGBP=X",
+      "type": "CALL",
+      "entry_price": 0.8358700275421143,
+      "entry_time": "2026-12-08T07:45:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "007d3d10",
+      "symbol": "EURCAD=X",
+      "type": "CALL",
+      "entry_price": 1.547629952430725,
+      "entry_time": "2026-12-08T07:45:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3005,7 +3021,7 @@
     }
   ],
   "daily_counter_date": "2026-12-08",
-  "daily_signal_count": 2,
+  "daily_signal_count": 4,
   "last_daily_report": "2026-12-07",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
