@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "3552471f",
-      "symbol": "EURCAD=X",
-      "type": "CALL",
-      "entry_price": 1.5474400520324707,
-      "entry_time": "2026-12-09T14:30:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "da6d0ec2",
       "symbol": "GBPAUD=X",
       "type": "CALL",
@@ -3078,6 +3070,17 @@
       "exit_time": "2026-12-09T09:15:00+00:00",
       "win": true,
       "pips": 8.5
+    },
+    {
+      "id": "3552471f",
+      "symbol": "EURCAD=X",
+      "type": "CALL",
+      "entry_price": 1.5474400520324707,
+      "exit_price": 1.5535000562667847,
+      "entry_time": "2026-12-09T14:30:00+00:00",
+      "exit_time": "2026-12-09T15:00:00+00:00",
+      "win": true,
+      "pips": 60.6
     }
   ],
   "daily_counter_date": "2026-12-09",
