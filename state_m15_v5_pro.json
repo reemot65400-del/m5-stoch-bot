@@ -1,6 +1,11 @@
 {
   "frozen_pairs": {
-    "CHFJPY=X": "2026-12-09T19:15:00+00:00"
+    "EURCAD=X": "2026-12-09T19:30:00+00:00",
+    "EURNZD=X": "2026-12-09T19:30:00+00:00",
+    "GBPCAD=X": "2026-12-09T19:30:00+00:00",
+    "AUDCAD=X": "2026-12-09T19:30:00+00:00",
+    "AUDCHF=X": "2026-12-09T19:30:00+00:00",
+    "CADCHF=X": "2026-12-09T19:30:00+00:00"
   },
   "open_trades": [
     {
@@ -9,6 +14,54 @@
       "type": "CALL",
       "entry_price": 188.302001953125,
       "entry_time": "2026-12-09T18:45:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "3b251310",
+      "symbol": "EURCAD=X",
+      "type": "CALL",
+      "entry_price": 1.5516799688339233,
+      "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "6dd76485",
+      "symbol": "EURNZD=X",
+      "type": "PUT",
+      "entry_price": 2.005009889602661,
+      "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "030354a5",
+      "symbol": "GBPCAD=X",
+      "type": "CALL",
+      "entry_price": 1.8611299991607666,
+      "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "1a64649e",
+      "symbol": "AUDCAD=X",
+      "type": "CALL",
+      "entry_price": 0.940280020236969,
+      "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "b148e42f",
+      "symbol": "AUDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.5630199909210205,
+      "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "ce18ae42",
+      "symbol": "CADCHF=X",
+      "type": "PUT",
+      "entry_price": 0.5987200140953064,
+      "entry_time": "2026-12-09T19:00:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3095,7 +3148,7 @@
     }
   ],
   "daily_counter_date": "2026-12-09",
-  "daily_signal_count": 4,
+  "daily_signal_count": 10,
   "last_daily_report": "2026-12-08",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
