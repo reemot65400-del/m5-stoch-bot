@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "066f0dbb",
-      "symbol": "AUDNZD=X",
-      "type": "PUT",
-      "entry_price": 1.2162699699401855,
-      "entry_time": "2026-12-09T08:45:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3057,6 +3048,17 @@
       "exit_time": "2026-12-08T13:30:00+00:00",
       "win": true,
       "pips": 7.9
+    },
+    {
+      "id": "066f0dbb",
+      "symbol": "AUDNZD=X",
+      "type": "PUT",
+      "entry_price": 1.2162699699401855,
+      "exit_price": 1.2154200077056885,
+      "entry_time": "2026-12-09T08:45:00+00:00",
+      "exit_time": "2026-12-09T09:15:00+00:00",
+      "win": true,
+      "pips": 8.5
     }
   ],
   "daily_counter_date": "2026-12-09",
