@@ -1,6 +1,6 @@
 {
   "frozen_pairs": {
-    "EURCAD=X": "2026-12-09T15:00:00+00:00"
+    "GBPAUD=X": "2026-12-09T15:15:00+00:00"
   },
   "open_trades": [
     {
@@ -9,6 +9,14 @@
       "type": "CALL",
       "entry_price": 1.5474400520324707,
       "entry_time": "2026-12-09T14:30:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "da6d0ec2",
+      "symbol": "GBPAUD=X",
+      "type": "CALL",
+      "entry_price": 1.976699948310852,
+      "entry_time": "2026-12-09T14:45:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3073,7 +3081,7 @@
     }
   ],
   "daily_counter_date": "2026-12-09",
-  "daily_signal_count": 2,
+  "daily_signal_count": 3,
   "last_daily_report": "2026-12-08",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
