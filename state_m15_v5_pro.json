@@ -1,11 +1,6 @@
 {
   "frozen_pairs": {
-    "EURCAD=X": "2026-12-09T19:30:00+00:00",
-    "EURNZD=X": "2026-12-09T19:30:00+00:00",
-    "GBPCAD=X": "2026-12-09T19:30:00+00:00",
-    "AUDCAD=X": "2026-12-09T19:30:00+00:00",
-    "AUDCHF=X": "2026-12-09T19:30:00+00:00",
-    "CADCHF=X": "2026-12-09T19:30:00+00:00"
+    "AUDCAD=X": "2026-12-09T19:45:00+00:00"
   },
   "open_trades": [
     {
@@ -54,6 +49,14 @@
       "type": "PUT",
       "entry_price": 0.5987200140953064,
       "entry_time": "2026-12-09T19:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "71963e65",
+      "symbol": "AUDCAD=X",
+      "type": "CALL",
+      "entry_price": 0.9402700066566467,
+      "entry_time": "2026-12-09T19:15:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3151,7 +3154,7 @@
     }
   ],
   "daily_counter_date": "2026-12-09",
-  "daily_signal_count": 10,
+  "daily_signal_count": 11,
   "last_daily_report": "2026-12-08",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
