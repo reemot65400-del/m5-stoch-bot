@@ -1,6 +1,17 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "EURCAD=X": "2026-12-09T15:00:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "3552471f",
+      "symbol": "EURCAD=X",
+      "type": "CALL",
+      "entry_price": 1.5474400520324707,
+      "entry_time": "2026-12-09T14:30:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3062,7 +3073,7 @@
     }
   ],
   "daily_counter_date": "2026-12-09",
-  "daily_signal_count": 1,
+  "daily_signal_count": 2,
   "last_daily_report": "2026-12-08",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
