@@ -9,14 +9,6 @@
   },
   "open_trades": [
     {
-      "id": "d1a71fe8",
-      "symbol": "CHFJPY=X",
-      "type": "CALL",
-      "entry_price": 188.302001953125,
-      "entry_time": "2026-12-09T18:45:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "3b251310",
       "symbol": "EURCAD=X",
       "type": "CALL",
@@ -3145,6 +3137,17 @@
       "exit_time": "2026-12-09T15:15:00+00:00",
       "win": false,
       "pips": 12.2
+    },
+    {
+      "id": "d1a71fe8",
+      "symbol": "CHFJPY=X",
+      "type": "CALL",
+      "entry_price": 188.302001953125,
+      "exit_price": 188.1230010986328,
+      "entry_time": "2026-12-09T18:45:00+00:00",
+      "exit_time": "2026-12-09T19:15:00+00:00",
+      "win": false,
+      "pips": 17.9
     }
   ],
   "daily_counter_date": "2026-12-09",
