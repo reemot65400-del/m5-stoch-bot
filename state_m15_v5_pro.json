@@ -1,6 +1,17 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "EURUSD=X": "2026-12-23T09:30:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "2233d573",
+      "symbol": "EURUSD=X",
+      "type": "PUT",
+      "entry_price": 1.06963312625885,
+      "entry_time": "2026-12-23T09:00:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3249,7 +3260,7 @@
     }
   ],
   "daily_counter_date": "2026-12-23",
-  "daily_signal_count": 6,
+  "daily_signal_count": 7,
   "last_daily_report": "2026-12-22",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
