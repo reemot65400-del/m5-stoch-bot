@@ -1,9 +1,7 @@
 {
   "frozen_pairs": {
-    "EURCAD=X": "2026-12-23T07:30:00+00:00",
-    "EURCHF=X": "2026-12-23T07:30:00+00:00",
-    "GBPCAD=X": "2026-12-23T07:30:00+00:00",
-    "GBPCHF=X": "2026-12-23T07:30:00+00:00"
+    "GBPCAD=X": "2026-12-23T07:45:00+00:00",
+    "GBPCHF=X": "2026-12-23T07:45:00+00:00"
   },
   "open_trades": [
     {
@@ -36,6 +34,22 @@
       "type": "PUT",
       "entry_price": 1.1057100296020508,
       "entry_time": "2026-12-23T07:00:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "a022e759",
+      "symbol": "GBPCAD=X",
+      "type": "PUT",
+      "entry_price": 1.8346600532531738,
+      "entry_time": "2026-12-23T07:15:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "ef1ccb48",
+      "symbol": "GBPCHF=X",
+      "type": "PUT",
+      "entry_price": 1.1060700416564941,
+      "entry_time": "2026-12-23T07:15:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3221,7 +3235,7 @@
     }
   ],
   "daily_counter_date": "2026-12-23",
-  "daily_signal_count": 4,
+  "daily_signal_count": 6,
   "last_daily_report": "2026-12-22",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
