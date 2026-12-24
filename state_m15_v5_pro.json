@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "46e2acb2",
-      "symbol": "AUDCAD=X",
-      "type": "CALL",
-      "entry_price": 0.9343600273132324,
-      "entry_time": "2026-12-24T14:30:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3332,6 +3323,17 @@
       "exit_time": "2026-12-24T14:45:00+00:00",
       "win": true,
       "pips": 5.5
+    },
+    {
+      "id": "46e2acb2",
+      "symbol": "AUDCAD=X",
+      "type": "CALL",
+      "entry_price": 0.9343600273132324,
+      "exit_price": 0.9354900121688843,
+      "entry_time": "2026-12-24T14:30:00+00:00",
+      "exit_time": "2026-12-24T15:00:00+00:00",
+      "win": true,
+      "pips": 11.3
     }
   ],
   "daily_counter_date": "2026-12-24",
