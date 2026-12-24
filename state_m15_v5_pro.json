@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "731042bb",
-      "symbol": "USDJPY=X",
-      "type": "CALL",
-      "entry_price": 161.85299682617188,
-      "entry_time": "2026-12-24T14:15:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "46e2acb2",
       "symbol": "AUDCAD=X",
       "type": "CALL",
@@ -3331,6 +3323,17 @@
       "exit_time": "2026-12-24T11:45:00+00:00",
       "win": true,
       "pips": 6.1
+    },
+    {
+      "id": "731042bb",
+      "symbol": "USDJPY=X",
+      "type": "CALL",
+      "entry_price": 161.85299682617188,
+      "exit_price": 161.9080047607422,
+      "entry_time": "2026-12-24T14:15:00+00:00",
+      "exit_time": "2026-12-24T14:45:00+00:00",
+      "win": true,
+      "pips": 5.5
     }
   ],
   "daily_counter_date": "2026-12-24",
