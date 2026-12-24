@@ -1,6 +1,26 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "EURNZD=X": "2026-12-24T11:45:00+00:00",
+    "GBPNZD=X": "2026-12-24T11:45:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "307d7cb7",
+      "symbol": "EURNZD=X",
+      "type": "PUT",
+      "entry_price": 1.9854700565338135,
+      "entry_time": "2026-12-24T11:15:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "581168ef",
+      "symbol": "GBPNZD=X",
+      "type": "PUT",
+      "entry_price": 2.3739500045776367,
+      "entry_time": "2026-12-24T11:15:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3293,7 +3313,7 @@
     }
   ],
   "daily_counter_date": "2026-12-24",
-  "daily_signal_count": 3,
+  "daily_signal_count": 5,
   "last_daily_report": "2026-12-23",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
