@@ -1,7 +1,5 @@
 {
-  "frozen_pairs": {
-    "EURCHF=X": "2026-12-24T07:30:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "05c5180e",
