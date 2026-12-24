@@ -1,6 +1,17 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "EURCHF=X": "2026-12-24T07:30:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "05c5180e",
+      "symbol": "EURCHF=X",
+      "type": "PUT",
+      "entry_price": 0.9237099885940552,
+      "entry_time": "2026-12-24T07:00:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3259,8 +3270,8 @@
       "pips": 4.57
     }
   ],
-  "daily_counter_date": "2026-12-23",
-  "daily_signal_count": 7,
+  "daily_counter_date": "2026-12-24",
+  "daily_signal_count": 1,
   "last_daily_report": "2026-12-23",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
