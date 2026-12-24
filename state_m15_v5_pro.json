@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "9ef75b60",
-      "symbol": "CHFJPY=X",
-      "type": "CALL",
-      "entry_price": 187.11500549316406,
-      "entry_time": "2026-12-24T08:45:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3288,6 +3279,17 @@
       "exit_time": "2026-12-24T08:00:00+00:00",
       "win": true,
       "pips": 2.2
+    },
+    {
+      "id": "9ef75b60",
+      "symbol": "CHFJPY=X",
+      "type": "CALL",
+      "entry_price": 187.11500549316406,
+      "exit_price": 187.07000732421875,
+      "entry_time": "2026-12-24T08:45:00+00:00",
+      "exit_time": "2026-12-24T09:15:00+00:00",
+      "win": false,
+      "pips": 4.5
     }
   ],
   "daily_counter_date": "2026-12-24",
