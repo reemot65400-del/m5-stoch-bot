@@ -1,7 +1,5 @@
 {
-  "frozen_pairs": {
-    "AUDCAD=X": "2026-12-24T15:00:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "46e2acb2",
