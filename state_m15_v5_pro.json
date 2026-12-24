@@ -1,6 +1,6 @@
 {
   "frozen_pairs": {
-    "USDJPY=X": "2026-12-24T14:45:00+00:00"
+    "AUDCAD=X": "2026-12-24T15:00:00+00:00"
   },
   "open_trades": [
     {
@@ -9,6 +9,14 @@
       "type": "CALL",
       "entry_price": 161.85299682617188,
       "entry_time": "2026-12-24T14:15:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "46e2acb2",
+      "symbol": "AUDCAD=X",
+      "type": "CALL",
+      "entry_price": 0.9343600273132324,
+      "entry_time": "2026-12-24T14:30:00+00:00",
       "signal_sent": true
     }
   ],
@@ -3326,7 +3334,7 @@
     }
   ],
   "daily_counter_date": "2026-12-24",
-  "daily_signal_count": 6,
+  "daily_signal_count": 7,
   "last_daily_report": "2026-12-23",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
