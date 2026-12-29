@@ -1,7 +1,5 @@
 {
-  "frozen_pairs": {
-    "GBPNZD=X": "2026-12-29T16:30:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "0619da21",
