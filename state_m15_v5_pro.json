@@ -4,14 +4,6 @@
   },
   "open_trades": [
     {
-      "id": "ae24b6ca",
-      "symbol": "GBPNZD=X",
-      "type": "CALL",
-      "entry_price": 2.3777999877929688,
-      "entry_time": "2026-12-29T15:45:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "0619da21",
       "symbol": "GBPNZD=X",
       "type": "CALL",
@@ -3364,6 +3356,17 @@
       "exit_time": "2026-12-29T08:45:00+00:00",
       "win": true,
       "pips": 7.1
+    },
+    {
+      "id": "ae24b6ca",
+      "symbol": "GBPNZD=X",
+      "type": "CALL",
+      "entry_price": 2.3777999877929688,
+      "exit_price": 2.376569986343384,
+      "entry_time": "2026-12-29T15:45:00+00:00",
+      "exit_time": "2026-12-29T16:15:00+00:00",
+      "win": false,
+      "pips": 12.3
     }
   ],
   "daily_counter_date": "2026-12-29",
