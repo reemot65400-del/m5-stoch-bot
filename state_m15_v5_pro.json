@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "32b7146b",
-      "symbol": "USDCAD=X",
-      "type": "CALL",
-      "entry_price": 1.4417500495910645,
-      "entry_time": "2026-12-30T14:00:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3453,6 +3444,17 @@
       "exit_time": "2026-12-30T14:00:00+00:00",
       "win": true,
       "pips": 2.6
+    },
+    {
+      "id": "32b7146b",
+      "symbol": "USDCAD=X",
+      "type": "CALL",
+      "entry_price": 1.4417500495910645,
+      "exit_price": 1.4420700073242188,
+      "entry_time": "2026-12-30T14:00:00+00:00",
+      "exit_time": "2026-12-30T14:30:00+00:00",
+      "win": true,
+      "pips": 3.2
     }
   ],
   "daily_counter_date": "2026-12-30",
