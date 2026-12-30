@@ -6,22 +6,6 @@
   },
   "open_trades": [
     {
-      "id": "f3ed323a",
-      "symbol": "EURAUD=X",
-      "type": "PUT",
-      "entry_price": 1.6381200551986694,
-      "entry_time": "2026-12-30T07:00:00+00:00",
-      "signal_sent": true
-    },
-    {
-      "id": "2a75a668",
-      "symbol": "EURNZD=X",
-      "type": "PUT",
-      "entry_price": 1.9803600311279297,
-      "entry_time": "2026-12-30T07:00:00+00:00",
-      "signal_sent": true
-    },
-    {
       "id": "58da3df9",
       "symbol": "EURCHF=X",
       "type": "PUT",
@@ -3412,6 +3396,28 @@
       "exit_time": "2026-12-29T16:30:00+00:00",
       "win": false,
       "pips": 5.5
+    },
+    {
+      "id": "f3ed323a",
+      "symbol": "EURAUD=X",
+      "type": "PUT",
+      "entry_price": 1.6381200551986694,
+      "exit_price": 1.6380599737167358,
+      "entry_time": "2026-12-30T07:00:00+00:00",
+      "exit_time": "2026-12-30T07:30:00+00:00",
+      "win": true,
+      "pips": 0.6
+    },
+    {
+      "id": "2a75a668",
+      "symbol": "EURNZD=X",
+      "type": "PUT",
+      "entry_price": 1.9803600311279297,
+      "exit_price": 1.9813200235366821,
+      "entry_time": "2026-12-30T07:00:00+00:00",
+      "exit_time": "2026-12-30T07:30:00+00:00",
+      "win": false,
+      "pips": 9.6
     }
   ],
   "daily_counter_date": "2026-12-30",
