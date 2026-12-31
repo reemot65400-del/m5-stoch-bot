@@ -1,6 +1,26 @@
 {
-  "frozen_pairs": {},
-  "open_trades": [],
+  "frozen_pairs": {
+    "EURAUD=X": "2026-12-31T09:45:00+00:00",
+    "GBPAUD=X": "2026-12-31T09:45:00+00:00"
+  },
+  "open_trades": [
+    {
+      "id": "8cb1ab40",
+      "symbol": "EURAUD=X",
+      "type": "PUT",
+      "entry_price": 1.634179949760437,
+      "entry_time": "2026-12-31T09:15:00+00:00",
+      "signal_sent": true
+    },
+    {
+      "id": "e3af3ba2",
+      "symbol": "GBPAUD=X",
+      "type": "PUT",
+      "entry_price": 1.9601399898529053,
+      "entry_time": "2026-12-31T09:15:00+00:00",
+      "signal_sent": true
+    }
+  ],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3480,7 +3500,7 @@
     }
   ],
   "daily_counter_date": "2026-12-31",
-  "daily_signal_count": 2,
+  "daily_signal_count": 4,
   "last_daily_report": "2026-12-30",
   "last_weekly_report": "2026-W44",
   "last_monthly_report": "2026-11"
