@@ -1,7 +1,5 @@
 {
-  "frozen_pairs": {
-    "AUDCHF=X": "2026-12-31T13:00:00+00:00"
-  },
+  "frozen_pairs": {},
   "open_trades": [
     {
       "id": "fd5428be",
