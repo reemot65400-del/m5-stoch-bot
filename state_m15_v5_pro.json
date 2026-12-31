@@ -1,15 +1,6 @@
 {
   "frozen_pairs": {},
-  "open_trades": [
-    {
-      "id": "fd5428be",
-      "symbol": "AUDCHF=X",
-      "type": "CALL",
-      "entry_price": 0.5642200112342834,
-      "entry_time": "2026-12-31T12:30:00+00:00",
-      "signal_sent": true
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "id": "c186d25b",
@@ -3519,6 +3510,17 @@
       "exit_time": "2026-12-31T12:30:00+00:00",
       "win": false,
       "pips": 6.8
+    },
+    {
+      "id": "fd5428be",
+      "symbol": "AUDCHF=X",
+      "type": "CALL",
+      "entry_price": 0.5642200112342834,
+      "exit_price": 0.5642200112342834,
+      "entry_time": "2026-12-31T12:30:00+00:00",
+      "exit_time": "2026-12-31T13:00:00+00:00",
+      "win": null,
+      "pips": 0.0
     }
   ],
   "daily_counter_date": "2026-12-31",
